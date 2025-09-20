@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  /* Base colors - Clean white */
+  --background: #ffffff;
+  --foreground: #1f2937;
+
+  /* Primary colors - Modern blue */
+  --primary: #4f46e5;
+  --primary-foreground: #ffffff;
+  --primary-50: #eef2ff;
+  --primary-100: #e0e7ff;
+  --primary-500: #4f46e5;
+  --primary-600: #4338ca;
+  --primary-700: #3730a3;
+
+  /* Secondary colors */
+  --secondary: #6b7280;
+  --secondary-foreground: #ffffff;
+
+  /* Accent colors */
+  --accent: #f3f4f6;
+  --accent-foreground: #374151;
+
+  /* Neutral colors */
+  --muted: #f9fafb;
+  --muted-foreground: #6b7280;
+
+  /* Border and input colors */
+  --border: #e5e7eb;
+  --input: #ffffff;
+  --ring: #4f46e5;
+
+  /* Status colors */
+  --success: #059669;
+  --success-foreground: #ffffff;
+  --warning: #d97706;
+  --warning-foreground: #ffffff;
+  --error: #dc2626;
+  --error-foreground: #ffffff;
+  --destructive: #dc2626;
+
+  /* Card and popover */
+  --card: #ffffff;
+  --card-foreground: #374151;
+  --popover: #ffffff;
+  --popover-foreground: #374151;
+
+  /* Radius */
+  --radius: 0.5rem;
+}
+
+
+/* Force light mode always - no dark theme */
+
+body {
+  background: #ffffff !important;
+  color: #1f2937 !important;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  background: #ffffff !important;
+}
+
+* {
+  box-sizing: border-box;
+}
